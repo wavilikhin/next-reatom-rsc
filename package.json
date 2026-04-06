@@ -1,0 +1,23 @@
+{
+  "name": "next-reatom-rsc-url-freeze-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@reatom/core": "1000.15.2",
+    "@reatom/react": "1000.2.2",
+    "next": "16.2.2",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "25.5.0",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.2",
+    "typescript": "6.0.2"
+  }
+}
